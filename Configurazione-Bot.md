@@ -7,7 +7,8 @@ Attuale file di config.json
   "soMessage": "Impostate una rotta verso %1s, l'ultima volta stava giocando a %2s qui %3s",
   "oAuth2ChatKey": "",
   "applicationId": "",
-  "applicationSecret": ""
+  "applicationSecret": "",
+  "cooldownSO": ""
 }
 ```
 
